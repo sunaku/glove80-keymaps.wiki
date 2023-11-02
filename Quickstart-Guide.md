@@ -4,7 +4,6 @@ To get started with my Glove80 keymaps:
 2. The "Build Firmware" button should be spinning now...
 > ![image](https://github.com/sunaku/glove80-keymaps/assets/9863/ae013478-5962-401e-810f-2a89eabc4637)
 3. Oops! :sweat_smile:  I forgot to specify the PR21 beta firmware.
-> **NOTE:** ⚠️ This screenshot is slightly out of date: please **choose PR21** instead of PR19! ⚠️
 > ![image](https://github.com/sunaku/glove80-keymaps/assets/9863/d732b147-1ca4-4c66-9527-abc22d2d64a9)
 4. Open the "Settings" tab, choose PR21, and go back to "Edit" tab.
 > **NOTE:** ⚠️ This screenshot is slightly out of date: please **choose PR21** instead of PR19! ⚠️
