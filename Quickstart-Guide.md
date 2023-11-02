@@ -8,7 +8,7 @@ To get started with my Glove80 keymaps:
 4. Open the "Settings" tab, choose PR21, and go back to "Edit" tab.
 > **NOTE:** ⚠️ This screenshot is slightly out of date: please **choose PR21** instead of PR19! ⚠️
 > ![image](https://github.com/sunaku/glove80-keymaps/assets/9863/822142aa-da24-4fcf-805d-e92a78b237a0)
-5. Now try "Build Firmware" again.  (:person_tipping_hand: Also notice how all the textboxes are editable now!)
+5. Now try "Build Firmware" again.  (:tipping_hand_person: Also notice how all the textboxes are editable now!)
 > ![image](https://github.com/sunaku/glove80-keymaps/assets/9863/8a404f09-47a9-4af2-bad8-6c1bdbadb879)
 6. Download the `*.uf2` firmware file to your computer.
 > ![image](https://github.com/sunaku/glove80-keymaps/assets/9863/03a6b4ec-6707-4eb0-be9b-0b6fb50b0994)
